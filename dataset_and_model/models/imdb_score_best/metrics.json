@@ -1,0 +1,41 @@
+{
+  "final_test_metrics": {
+    "rmse": 1.0144189889593378,
+    "mae": 0.7695087113802913,
+    "r2": 0.47336056064624277,
+    "test_rows": 1982
+  },
+  "best_model": {
+    "selection_type": "single_model",
+    "model_name": "catboost_with_popularity",
+    "cv_rmse": 1.050261869915963,
+    "cv_mae": 0.7957762606195838,
+    "cv_r2": 0.46268390584366564
+  },
+  "best_individual_cv_model": {
+    "model_name": "catboost_with_popularity",
+    "cv_rmse_mean": 1.050261869915963,
+    "cv_mae_mean": 0.7957762606195838,
+    "cv_r2_mean": 0.46268390584366564
+  },
+  "ensemble_cv_metrics": {
+    "model_name": "weighted_top3_ensemble",
+    "members": [
+      "catboost_with_popularity",
+      "extra_trees",
+      "catboost_core"
+    ],
+    "weights": {
+      "catboost_with_popularity": 0.3540304314018879,
+      "extra_trees": 0.32548684077545426,
+      "catboost_core": 0.3204827278226578
+    },
+    "cv_rmse_mean": 1.087859328435737,
+    "cv_mae_mean": 0.8387001877079638,
+    "cv_r2_mean": 0.4236863985065822
+  },
+  "skipped_models": [
+    "lightgbm_not_installed",
+    "xgboost_not_installed"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "train_file": "data/final/movie_model_popular_train.csv",
+  "test_file": "data/final/movie_model_popular_test.csv",
+  "schema_file": "data/final/movie_model_dataset_popular_schema.json",
+  "ensemble_export": "models/imdb_score_catboost_popular/ensemble.joblib",
+  "feature_columns": [
+    "language_variant_count",
+    "year",
+    "runtime_minutes",
+    "runtime_missing",
+    "genre_count",
+    "has_multiple_genres",
+    "genre_unknown",
+    "actor_count",
+    "director_count",
+    "director_missing",
+    "lead_actor_title_count",
+    "cast_title_count_mean",
+    "cast_title_count_max",
+    "lead_director_title_count",
+    "director_title_count_mean",
+    "director_title_count_max",
+    "genre__action",
+    "genre__adventure",
+    "genre__comedy",
+    "genre__crime",
+    "genre__drama",
+    "genre__family",
+    "genre__horror",
+    "genre__musical",
+    "genre__mystery",
+    "genre__romance",
+    "genre__thriller",
+    "language",
+    "language_signature",
+    "release_decade",
+    "runtime_impute_source",
+    "runtime_bucket",
+    "primary_genre",
+    "secondary_genre",
+    "tertiary_genre",
+    "genre_signature",
+    "actor_1",
+    "actor_2",
+    "actor_3",
+    "actor_4",
+    "actor_5",
+    "director_1",
+    "director_2",
+    "actor_1_director_1_combo",
+    "primary_genre_language_combo"
+  ],
+  "random_state": 42,
+  "validation_size": 0.15,
+  "ensemble_configs": [
+    {
+      "name": "member_1_shallower",
+      "params": {
+        "iterations": 3000,
+        "learning_rate": 0.03,
+        "depth": 6,
+        "l2_leaf_reg": 7.0,
+        "random_seed": 42
+      }
+    },
+    {
+      "name": "member_2_balanced",
+      "params": {
+        "iterations": 2500,
+        "learning_rate": 0.035,
+        "depth": 7,
+        "l2_leaf_reg": 9.0,
+        "random_seed": 123
+      }
+    },
+    {
+      "name": "member_3_low_lr",
+      "params": {
+        "iterations": 5000,
+        "learning_rate": 0.02,
+        "depth": 7,
+        "l2_leaf_reg": 10.0,
+        "random_seed": 777
+      }
+    }
+  ]
+}

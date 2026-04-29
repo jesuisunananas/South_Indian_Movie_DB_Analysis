@@ -1,1 +1,8 @@
-venv/
+venv/.DS_Store
+.DS_Store
+dataset_and_model/data/raw/imdb/
+.DS_Store
+
+# Ignore large raw IMDb data
+.DS_Store
+dataset_and_model/data/raw/imdb/

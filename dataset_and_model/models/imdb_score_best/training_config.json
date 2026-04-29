@@ -1,0 +1,21 @@
+{
+  "train_file": "/Users/abinghambianco/Developer/south-ind-pres/data/final/movie_model_train.csv",
+  "test_file": "/Users/abinghambianco/Developer/south-ind-pres/data/final/movie_model_test.csv",
+  "schema_file": "/Users/abinghambianco/Developer/south-ind-pres/data/final/movie_model_dataset_schema.json",
+  "cv_folds": 3,
+  "history_folds": 3,
+  "random_state": 42,
+  "candidate_models": [
+    "catboost_core",
+    "catboost_with_popularity",
+    "ridge_text",
+    "elasticnet_text",
+    "extra_trees"
+  ],
+  "saved_model_paths": [
+    {
+      "model_name": "catboost_with_popularity",
+      "path": "/Users/abinghambianco/Developer/south-ind-pres/models/imdb_score_best/catboost_with_popularity.cbm"
+    }
+  ]
+}

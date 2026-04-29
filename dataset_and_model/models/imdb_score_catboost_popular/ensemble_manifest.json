@@ -1,0 +1,40 @@
+{
+  "members": [
+    {
+      "name": "member_1_shallower",
+      "path": "models/imdb_score_catboost_popular/member_1.cbm",
+      "params": {
+        "iterations": 3000,
+        "learning_rate": 0.03,
+        "depth": 6,
+        "l2_leaf_reg": 7.0,
+        "random_seed": 42
+      },
+      "best_iteration": 729
+    },
+    {
+      "name": "member_2_balanced",
+      "path": "models/imdb_score_catboost_popular/member_2.cbm",
+      "params": {
+        "iterations": 2500,
+        "learning_rate": 0.035,
+        "depth": 7,
+        "l2_leaf_reg": 9.0,
+        "random_seed": 123
+      },
+      "best_iteration": 687
+    },
+    {
+      "name": "member_3_low_lr",
+      "path": "models/imdb_score_catboost_popular/member_3.cbm",
+      "params": {
+        "iterations": 5000,
+        "learning_rate": 0.02,
+        "depth": 7,
+        "l2_leaf_reg": 10.0,
+        "random_seed": 777
+      },
+      "best_iteration": 1214
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  {
+    "model_name": "catboost_with_popularity",
+    "path": "/Users/abinghambianco/Developer/south-ind-pres/models/imdb_score_best/catboost_with_popularity.cbm"
+  }
+]

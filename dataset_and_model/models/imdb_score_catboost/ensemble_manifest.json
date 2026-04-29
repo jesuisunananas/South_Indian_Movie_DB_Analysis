@@ -1,0 +1,40 @@
+{
+  "members": [
+    {
+      "name": "member_1_shallower",
+      "path": "/Users/abinghambianco/Developer/south-ind-pres/models/imdb_score_catboost/member_1.cbm",
+      "params": {
+        "iterations": 3000,
+        "learning_rate": 0.03,
+        "depth": 6,
+        "l2_leaf_reg": 7.0,
+        "random_seed": 42
+      },
+      "best_iteration": 2035
+    },
+    {
+      "name": "member_2_balanced",
+      "path": "/Users/abinghambianco/Developer/south-ind-pres/models/imdb_score_catboost/member_2.cbm",
+      "params": {
+        "iterations": 2500,
+        "learning_rate": 0.035,
+        "depth": 7,
+        "l2_leaf_reg": 9.0,
+        "random_seed": 123
+      },
+      "best_iteration": 1852
+    },
+    {
+      "name": "member_3_low_lr",
+      "path": "/Users/abinghambianco/Developer/south-ind-pres/models/imdb_score_catboost/member_3.cbm",
+      "params": {
+        "iterations": 5000,
+        "learning_rate": 0.02,
+        "depth": 7,
+        "l2_leaf_reg": 10.0,
+        "random_seed": 777
+      },
+      "best_iteration": 2182
+    }
+  ]
+}

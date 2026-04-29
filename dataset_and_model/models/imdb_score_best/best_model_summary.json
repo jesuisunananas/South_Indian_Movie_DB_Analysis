@@ -1,0 +1,7 @@
+{
+  "selection_type": "single_model",
+  "model_name": "catboost_with_popularity",
+  "cv_rmse": 1.050261869915963,
+  "cv_mae": 0.7957762606195838,
+  "cv_r2": 0.46268390584366564
+}

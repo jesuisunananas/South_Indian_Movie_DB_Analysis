@@ -1,0 +1,31 @@
+{
+  "input_file": "/Users/abinghambianco/Developer/South_Indian_Movie_DB_Analysis/dataset_and_model/data/final/movie_model_dataset.csv",
+  "train_file": "/Users/abinghambianco/Developer/South_Indian_Movie_DB_Analysis/dataset_and_model/data/final/movie_model_train.csv",
+  "test_file": "/Users/abinghambianco/Developer/South_Indian_Movie_DB_Analysis/dataset_and_model/data/final/movie_model_test.csv",
+  "test_size": 0.2,
+  "random_state": 42,
+  "group_by_movie_id": true,
+  "train_rows": 7896,
+  "test_rows": 1980,
+  "train_unique_movie_ids": 7607,
+  "test_unique_movie_ids": 1913,
+  "movie_id_overlap_between_splits": 0,
+  "stratify_label_top_counts": [
+    [
+      "tamil",
+      2969
+    ],
+    [
+      "malayalam",
+      2969
+    ],
+    [
+      "telugu",
+      2788
+    ],
+    [
+      "kannada",
+      1150
+    ]
+  ]
+}
