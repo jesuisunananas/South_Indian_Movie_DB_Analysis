@@ -6,3 +6,43 @@ dataset_and_model/data/raw/imdb/
 # Ignore large raw IMDb data
 .DS_Store
 dataset_and_model/data/raw/imdb/
+
+# Python virtual environments
+venv/
+.venv/
+model&data_2.0/venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Large model/data outputs
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# Mac files
+.DS_Store
+
+# virtual environments
+venv/
+.venv/
+model&data_2.0/venv/
+
+# Python junk
+__pycache__/
+*.pyc
+
+# large model files
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Mac junk
+.DS_Store

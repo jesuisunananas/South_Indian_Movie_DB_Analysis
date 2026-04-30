@@ -144,7 +144,7 @@ if submit:
             'Language': [language],
             'Genre': [genre_str],
             'Top_5_Actors': [actors],
-            'Summary': [summary]
+            'summary_text': [summary]
         }
         
         user_df = pd.DataFrame(user_data)

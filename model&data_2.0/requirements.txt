@@ -5,3 +5,5 @@ xgboost
 streamlit
 cinemagoer
 wikipedia
+sentence-transformers
+nltk
